@@ -1,5 +1,12 @@
 const CHANGELOG_DATA = [
   {
+    version: "v1.1.8",
+    date: "2026-12-13",
+    logs: [
+      "支援新版模組log格式"
+    ]
+  },
+  {
     version: "v1.1.7",
     date: "2026-12-06",
     logs: [
